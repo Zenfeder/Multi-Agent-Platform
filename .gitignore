@@ -1,0 +1,61 @@
+# === Backend (Python) ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+*.whl
+
+# === Frontend (Node) ===
+node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env.local
+frontend/.env.*.local
+*.tsbuildinfo
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Environment ===
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# === uv ===
+uv.lock
+!backend/uv.lock
+
+# === Logs ===
+*.log
+logs/
+
+# === Generated files ===
+output/
+*.pdf
+*.pptx
+!docs/**/*.pdf
+
+# === Test / Coverage ===
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# === Docker ===
+postgres-data/
+redis-data/
